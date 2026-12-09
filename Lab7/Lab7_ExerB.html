@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KampusFit Club</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerB.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="side-nav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <main class="page-content">
+
+        <!-- Banner Section -->
+        <header class="banner">
+
+            <img src="fitness-banner.jpg"
+                 alt="Students exercising together">
+
+            <div class="banner-text">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Together, Healthier Forever!</p>
+            </div>
+
+        </header>
+
+
+        <!-- About Section -->
+        <section class="section" id="about">
+
+            <h2>About KampusFit</h2>
+
+            <p>
+                KampusFit is a student fitness club that encourages
+                students to maintain a healthy and active lifestyle.
+                We provide fun activities, fitness programmes and
+                opportunities for students to stay active together.
+            </p>
+
+            <p>
+                Join us to improve your fitness, build confidence
+                and develop a healthy lifestyle!
+            </p>
+
+        </section>
+
+
+        <!-- Coach Profile Section -->
+        <section class="section" id="coach">
+
+            <h2>Meet Our Coach</h2>
+
+            <div class="profile-card">
+
+                <img src="coach.jpg"
+                     alt="Fitness coach"
+                     class="coach-image">
+
+                <h3>Choi San</h3>
+
+                <p class="coach-title">Professional Fitness Coach</p>
+
+                <p>
+                    Choi San is an experienced fitness coach who enjoys
+                    helping students achieve their fitness goals.
+                    He focuses on strength training, cardio and
+                    healthy lifestyle habits.
+                </p>
+
+                <!-- Social Media Links -->
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener">Instagram</a>
+
+                    <a href="https://www.facebook.com/"
+                       target="_blank"
+                       rel="noopener">Facebook</a>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank"
+                       rel="noopener">LinkedIn</a>
+
+                </div>
+
+                <a href="mailto:coach@example.com"
+                   class="contact-btn">Contact</a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Join Section -->
+        <section class="section" id="join">
+
+            <h2>Join KampusFit Club</h2>
+
+            <div class="join-background">
+
+                <!-- Registration Progress Bar -->
+                <div class="progress-section">
+
+                    <h3>Form Completion Progress</h3>
+
+                    <p id="progress-text">0% Completed</p>
+
+                    <div class="progress-container">
+
+                        <div class="progress-bar"
+                             id="progress-bar">
+                        </div>
+
+                    </div>
+
+                    <p id="progress-message"></p>
+
+                </div>
+
+
+                <!-- Registration Form -->
+                <form id="membership-form"
+                      class="signup-form">
+
+                    <h3>Membership Registration</h3>
+
+                    <!-- Name -->
+                    <label for="name">Full Name:</label>
+
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your full name"
+                           required>
+
+
+                    <!-- Email -->
+                    <label for="email">Email Address:</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+
+
+                    <!-- Phone Number -->
+                    <label for="phone">Phone Number:</label>
+
+                    <input type="tel"
+                           id="phone"
+                           name="phone"
+                           placeholder="Enter your phone number"
+                           required>
+
+
+                    <!-- Preferred Activity -->
+                    <label for="activity">Preferred Activity:</label>
+
+                    <select id="activity"
+                            name="activity"
+                            required>
+
+                        <option value="">Select an activity</option>
+
+                        <option value="Yoga">Yoga</option>
+
+                        <option value="Cardio">Cardio</option>
+
+                        <option value="Strength Training">
+                            Strength Training
+                        </option>
+
+                        <option value="Zumba">Zumba</option>
+
+                    </select>
+
+
+                    <!-- Submit Button -->
+                    <button type="submit" id="submit-btn">
+                        Submit Registration
+                    </button>
+
+                    <p id="success-message"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>
+                &copy; 2026 KampusFit Club.
+                All Rights Reserved.
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
