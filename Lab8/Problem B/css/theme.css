@@ -1,0 +1,287 @@
+
+/* 1. Bootstrap Theme Customization */
+
+:root {
+    --bs-primary: #7c2ed6;
+    --bs-primary-rgb: 124, 46, 214;
+    --bs-body-font-family: 'Nunito', Arial, sans-serif;
+    --bs-body-color: #29243b;
+
+    --brand: #7c2ed6;
+    --brand-dark: #24154f;
+    --brand-accent: #ffc629;
+}
+
+/* 2. General Styling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+
+/* 3. Navigation Bar */
+
+.brand-navbar {
+    background-color: var(--brand-dark);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+.brand-logo {
+    color: var(--brand-accent);
+}
+
+.navbar .nav-link {
+    color: #ffffff;
+    margin: 0 5px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--brand-accent);
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+.cart-button {
+    font-weight: 700;
+}
+
+/* 4. Hero / Header Section */
+
+.hero-section {
+    min-height: 350px;
+    padding: 65px 0;
+    color: #ffffff;
+
+    background-image:
+        linear-gradient(120deg, #25134f, #7629d7);
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 15px;
+    text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.hero-content p {
+    max-width: 450px;
+    margin-bottom: 20px;
+}
+
+.hero-section .btn-warning {
+    background-color: var(--brand-accent);
+    border: none;
+    font-weight: 700;
+}
+
+.hero-section .btn-warning:hover {
+    background-color: #f0ad00;
+}
+
+/* Laptop illustration in the hero */
+.hero-illustration {
+    position: relative;
+    width: min(300px, 85%);
+    height: 220px;
+    margin: 15px auto;
+    background: #21154b;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    padding: 30px;
+}
+
+.laptop-screen {
+    width: 75%;
+    height: 125px;
+    margin: auto;
+    padding: 10px;
+    background: #7c2ed6;
+    border-radius: 5px;
+}
+
+.screen-content {
+    width: 100%;
+    height: 100%;
+    background: #c6b1ff;
+    border-radius: 3px;
+}
+
+.laptop-base {
+    width: 85%;
+    height: 9px;
+    margin: 5px auto;
+    background: #eeeeee;
+    border-radius: 10px;
+}
+
+.hero-dot {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    width: 20px;
+    height: 25px;
+    background: var(--brand-accent);
+    border-radius: 50%;
+}
+
+/* 5. Product Section */
+
+.section-heading h2 {
+    display: inline-block;
+    border-bottom: 3px solid var(--brand-accent);
+    padding-bottom: 8px;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.product-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-one {
+    background: linear-gradient(135deg, #c5a5ff, #7133d2);
+}
+
+.product-two {
+    background: linear-gradient(135deg, #ffc629, #9637b5);
+}
+
+.product-three {
+    background: linear-gradient(135deg, #9ca9ee, #21154f);
+}
+
+.product-icon {
+    font-size: 4rem;
+}
+
+.product-card .card-title {
+    font-size: 1.05rem;
+}
+
+.product-card .card-text {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.product-price {
+    color: var(--brand);
+    font-weight: 800;
+}
+
+.btn-primary {
+    background-color: var(--brand);
+    border-color: var(--brand);
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #5d1eaa;
+    border-color: #5d1eaa;
+}
+
+/* 6. Contact Section */
+
+.contact-section {
+    background-color: #f5f1ff;
+}
+
+.contact-section h2 {
+    color: var(--brand-dark);
+}
+
+.contact-section form {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* 7. Footer*/
+
+.site-footer {
+    background-color: var(--brand-dark);
+    color: #ffffff;
+}
+
+/* 8. Responsive Design */
+
+@media (max-width: 767.98px) {
+
+    .hero-section {
+        text-align: center;
+        padding: 45px 0;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-illustration {
+        margin-top: 30px;
+    }
+
+    .navbar .nav-link {
+        padding: 10px 0;
+    }
+
+    .cart-button {
+        margin-top: 10px;
+    }
+}
+
+
+/* 9. Shopping Cart Receipt */
+
+.receipt-summary {
+    background-color: #f5f1ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.receipt-summary h5 {
+    color: var(--brand-dark);
+}
+
+.receipt-summary p {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 10px;
+}
+
